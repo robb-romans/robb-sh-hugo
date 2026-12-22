@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "autoprefixer": "^10.7.1",
-    "hugo-extended": "^0.171.2",
+    "hugo-extended": "^0.172.2",
     "npm-run-all": "^4.1.5",
     "postcss": "^8.5.35",
     "postcss-cli": "^12.0.0",
